@@ -1,1 +1,5 @@
-# CS214_FinalProject_FourLoop
+# CANTEEN ORDERING SYSTEM
+
+**Demo and Walkthrough video:**
+
+## Team Information
