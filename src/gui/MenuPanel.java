@@ -15,6 +15,7 @@ import model.MenuItem;
 import model.Order;
 import storage.MenuStore;
 import storage.OrderStore;
+import java.awt.Color;
 
 /** Screen 1: manage the menu (add, view, search, edit, delete). */
 public class MenuPanel extends JPanel {
@@ -67,6 +68,33 @@ public class MenuPanel extends JPanel {
         toggleButton.addActionListener(e -> toggleItem());
         deleteButton.addActionListener(e -> deleteItem());
         refresh();
+        applyMenuButtonColors(addButton, editButton, toggleButton, deleteButton, searchButton, clearButton);
+    }
+    private void applyMenuButtonColors(
+            JButton addButton,
+            JButton editButton,
+            JButton toggleButton,
+            JButton deleteButton,
+            JButton searchButton,
+            JButton clearButton
+    ) {
+        styleButton(addButton, new Color(37, 99, 235), Color.WHITE);      // Blue - Add Item
+        styleButton(editButton, new Color(79, 70, 229), Color.WHITE);     // Indigo - Edit Selected
+        styleButton(toggleButton, new Color(217, 119, 6), Color.WHITE);   // Amber - Toggle Available
+        styleButton(deleteButton, new Color(220, 38, 38), Color.WHITE);   // Red - Delete Selected
+        styleButton(searchButton, new Color(13, 148, 136), Color.WHITE);  // Teal - Search
+        styleButton(clearButton, new Color(100, 116, 139), Color.WHITE); // Slate - Clear Search
+    }
+
+
+    private void styleButton(JButton button, Color background, Color foreground) {
+        if (button == null) {
+            return;
+        }
+        button.setBackground(background);
+        button.setForeground(foreground);
+        button.setFocusPainted(false);
+        button.setOpaque(true);
     }
 
     /** Reloads the table from the store, applying the search text. */
