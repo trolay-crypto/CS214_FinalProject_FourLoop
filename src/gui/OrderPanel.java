@@ -22,6 +22,7 @@ import model.MenuItem;
 import model.Order;
 import storage.MenuStore;
 import storage.OrderStore;
+import java.awt.Color;
 
 /** Screen 2: build and place a customer order. */
 public class OrderPanel extends JPanel {
@@ -61,6 +62,9 @@ public class OrderPanel extends JPanel {
         left.add(new JScrollPane(itemTable), BorderLayout.CENTER);
         JPanel addRow = new JPanel(new FlowLayout(FlowLayout.LEFT));
         JButton addButton = new JButton("Add to Order");
+        addButton.setBackground(new Color(37, 99, 235)); // Blue
+        addButton.setForeground(Color.WHITE);
+        addButton.setFocusPainted(false);
         addRow.add(new JLabel("Quantity:"));
         addRow.add(quantitySpinner);
         addRow.add(addButton);
@@ -88,7 +92,24 @@ public class OrderPanel extends JPanel {
         placeButton.addActionListener(e -> placeOrder());
         clearButton.addActionListener(e -> { currentOrder = null; updateCart(); });
         refresh();
+        applyOrderButtonColors(addButton, placeButton, clearButton);
     }
+        private void applyOrderButtonColors(JButton addButton, JButton placeButton, JButton clearButton) {
+        styleButton(addButton, new Color(37, 99, 235), Color.WHITE);    // Blue - Add to Order
+        styleButton(placeButton, new Color(22, 163, 74), Color.WHITE);  // Green - Place Order
+        styleButton(clearButton, new Color(220, 38, 38), Color.WHITE);  // Red - Clear Order
+    }
+
+    private void styleButton(JButton button, Color background, Color foreground) {
+        if (button == null) {
+            return;
+        }
+        button.setBackground(background);
+        button.setForeground(foreground);
+        button.setFocusPainted(false);
+        button.setOpaque(true);
+    }
+
 
     /** Reloads the list of available items from the menu. */
     public void refresh() {

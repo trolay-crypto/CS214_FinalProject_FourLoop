@@ -1,5 +1,7 @@
 package gui;
-
+/**
+ * Adding or editing items in the menu.
+ */
 import java.awt.Component;
 import java.awt.GridLayout;
 import javax.swing.JComboBox;
