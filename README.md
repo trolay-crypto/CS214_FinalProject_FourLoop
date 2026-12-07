@@ -18,7 +18,7 @@ Demo and walkthrough video: [Watch on YouTube](https://www.youtube.com/)
 
 ## About the Project
 
-School canteen has to manually manage food and drink orders. At peak break time, this manual process slows things down, and it is hard to track daily sales and order history. A canteen ordering system helps to manage menu items, accept customer orders, process orders, and store records between sessions.
+The Canteen Ordering System is a Java desktop application designed to help manage canteen menu items and customer orders. It allows users to manage food and drink items, create orders, calculate totals with an optional student discount, and monitor order history. The system uses a graphical user interface built with Java Swing and stores its records in CSV text files.
 
 The full requirements, use cases, class diagrams, screen designs, and data dictionary are in the SRS.
 
