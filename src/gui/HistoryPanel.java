@@ -1,5 +1,6 @@
 package gui;
 
+
 import java.awt.BorderLayout;
 import java.awt.FlowLayout;
 import java.io.IOException;
@@ -15,8 +16,10 @@ import javax.swing.table.DefaultTableModel;
 import model.Order;
 import storage.OrderStore;
 
+
 /** Screen 3: view, search, update, and delete placed orders. */
 public class HistoryPanel extends JPanel {
+
 
     private final OrderStore orderStore;
     private final JTextField searchField = new JTextField(14);
@@ -25,6 +28,7 @@ public class HistoryPanel extends JPanel {
     private final JTable orderTable = new JTable(tableModel);
     private final JTextArea detailArea = new JTextArea(6, 30);
 
+
     /**
      * Builds the screen.
      * @param orderStore where orders are kept
@@ -32,6 +36,7 @@ public class HistoryPanel extends JPanel {
     public HistoryPanel(OrderStore orderStore) {
         this.orderStore = orderStore;
         setLayout(new BorderLayout(8, 8));
+
 
         JPanel top = new JPanel(new FlowLayout(FlowLayout.LEFT));
         JButton searchButton = new JButton("Search");
@@ -42,10 +47,12 @@ public class HistoryPanel extends JPanel {
         top.add(clearButton);
         add(top, BorderLayout.NORTH);
 
+
         orderTable.setAutoCreateRowSorter(true);
         detailArea.setEditable(false);
         add(new JSplitPane(JSplitPane.VERTICAL_SPLIT, new JScrollPane(orderTable), new JScrollPane(detailArea)),
                 BorderLayout.CENTER);
+
 
         JPanel bottom = new JPanel(new FlowLayout(FlowLayout.LEFT));
         JButton servedButton = new JButton("Mark Served");
@@ -56,6 +63,7 @@ public class HistoryPanel extends JPanel {
         bottom.add(deleteButton);
         add(bottom, BorderLayout.SOUTH);
 
+
         searchButton.addActionListener(e -> refresh());
         searchField.addActionListener(e -> refresh());
         clearButton.addActionListener(e -> { searchField.setText(""); refresh(); });
@@ -65,6 +73,7 @@ public class HistoryPanel extends JPanel {
         deleteButton.addActionListener(e -> deleteOrder());
         refresh();
     }
+
 
     /** Reloads the table from the store, applying the search text. */
     public void refresh() {
@@ -78,7 +87,13 @@ public class HistoryPanel extends JPanel {
                         order.getItemCount(), String.format("%.2f", order.getTotal())});
             }
         }
+        if (tableModel.getRowCount() == 0) {
+            detailArea.setText(orderStore.findAll().isEmpty()
+                    ? "No orders yet.\nGo to the New Order tab, place an order, and it will appear here."
+                    : "No orders match your search. Click Show All.");
+        }
     }
+
 
     private void showDetails() {
         String id = GuiUtil.selectedId(orderTable, tableModel);
@@ -96,6 +111,7 @@ public class HistoryPanel extends JPanel {
         detailArea.setText(sb.toString());
     }
 
+
     private Order selectedOrder() {
         String id = GuiUtil.selectedId(orderTable, tableModel);
         if (id == null) {
@@ -104,6 +120,7 @@ public class HistoryPanel extends JPanel {
         }
         return orderStore.find(id);
     }
+
 
     private void changeStatus(Order.Status newStatus) {
         Order order = selectedOrder();
@@ -117,6 +134,7 @@ public class HistoryPanel extends JPanel {
         refresh();
     }
 
+
     private void deleteOrder() {
         Order order = selectedOrder();
         if (order == null) return;
@@ -126,6 +144,7 @@ public class HistoryPanel extends JPanel {
             refresh();
         }
     }
+
 
     private void save() {
         try {
