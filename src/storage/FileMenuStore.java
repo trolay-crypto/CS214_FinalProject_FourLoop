@@ -1,5 +1,5 @@
 package storage;
-
+// Handles CSV file persistence of menu items.
 import exceptions.DuplicateIdException;
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
