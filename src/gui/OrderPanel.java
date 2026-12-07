@@ -22,6 +22,7 @@ import model.MenuItem;
 import model.Order;
 import storage.MenuStore;
 import storage.OrderStore;
+import java.awt.Color;
 
 /** Screen 2: build and place a customer order. */
 public class OrderPanel extends JPanel {
@@ -61,6 +62,9 @@ public class OrderPanel extends JPanel {
         left.add(new JScrollPane(itemTable), BorderLayout.CENTER);
         JPanel addRow = new JPanel(new FlowLayout(FlowLayout.LEFT));
         JButton addButton = new JButton("Add to Order");
+        addButton.setBackground(new Color(37, 99, 235)); // Blue
+        addButton.setForeground(Color.WHITE);
+        addButton.setFocusPainted(false);
         addRow.add(new JLabel("Quantity:"));
         addRow.add(quantitySpinner);
         addRow.add(addButton);

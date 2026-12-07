@@ -1,5 +1,5 @@
 # orderId,customer,status,discountPercent,itemId:qty;itemId:qty
-O-001,Juan Dela Cruz,SERVED,0.0,M-001:1;D-001:1
-O-002,Maria Santos,PENDING,10.0,M-002:2;S-001:1
+O-002,Maria Santos,SERVED,10.0,M-002:2;S-001:1
 O-003,nics,PENDING,0.0,M-001:1
 O-004,Moon,PENDING,0.0,M-001:1;D-002:2
+O-005,greys,PENDING,0.0,M-001:1
