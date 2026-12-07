@@ -49,19 +49,6 @@ The full requirements, use cases, class diagrams, screen designs, and data dicti
 
 **Requirements:** JDK 11 or later (JDK 21 recommended). Any IDE works, for example NetBeans.
 
-### Option 1: In your IDE
-
-1. Open this project folder in your IDE (in NetBeans: **File**, **Open Project**, or create a new Java project and add the `src` folder as the source folder).
-2. Run the class `Main` (the file `src/Main.java`).
-3. Make sure the program runs from the project folder so it can locate the `data` folder. In NetBeans this is the default.
-
-### Option 2: From the command line
-
-On macOS or Linux, open a terminal in this folder and run:
-
-```bash
-./run.sh
-
 Data files: The program reads and writes files in data/ (for example data/menu.csv and data/orders.csv). If a data file does not exist yet, the program starts cleanly and creates it when data is saved.
 
 Run the tests: ./run.sh test (or run.bat test) runs the test runner/checks to verify validation rules, file persistence, and ordering logic.
@@ -108,9 +95,9 @@ ss HAHHAAHAHHAAH
 ## Data Files
 | File | Contents | Sample line (placeholder) |
 | :--- | :--- | :--- |
-| `data/menu.csv` | Menu items: ID, category/type, name, price, availability/extra fields | `M-001, Meal, Chicken Adobo w/ Rice, 65.00, Available` |
-| `data/orders.csv` | Recorded orders: order ID, date/time, customer, items, total, status | `ORD-001, 2026-12-07, Juan Dela Cruz, M-001 x1, 65.00, Completed` |
-| `data/menu_damaged_sample.csv` | Sample file with intentional errors used to test damaged-line handling | `M-002, Meal, Sinigang, not_a_price` |
+| `data/menu.csv` | One menu item per line: ID, category/type, name, price, availability/extra fields | `M-001,Meal,Chicken Adobo w/ Rice,65.00,Available` |
+| `data/orders.csv` | One recorded order per line: order ID, date/time, customer, items, total, status | `ORD-001,2026-12-07,Juan Dela Cruz,M-001 x1,65.00,Completed` |
+| `data/menu_damaged_sample.csv` | A file with deliberate mistakes, used to test the damaged-line handling | `M-002,Meal,Sinigang,not_a_price` |
 
 canteen-ordering-system/
 ├── src/
@@ -177,10 +164,3 @@ We confirm that this project is our own work, that all sources are credited abov
 | Mary Grace B. Orcales | Mary Grace B. Orcales | 2026-12-07 | papalitan pa date
 | Ma. Camille O. Resare | Ma. Camille O. Resare | 2026-12-07 | papalitan pa date
 | Nicole Rhyz N. Pentecostes | Nicole Rhyz N. Pentecostes | 2026-12-07 | papalitan pa date
-
-
-
-
-
-
-
