@@ -2,8 +2,6 @@
 
 Demo and walkthrough video: [Watch on YouTube](https://www.youtube.com/)
 
-> **NOTE FOR STUDENTS:** Replace the video link above with your team's real walkthrough video link before submission. Update any placeholder names, menu items, file paths, and classes to match your actual implementation.
-
 ## Team Information
 
 | Member name | Role | Main parts written |
@@ -63,3 +61,126 @@ On macOS or Linux, open a terminal in this folder and run:
 
 ```bash
 ./run.sh
+
+Data files: The program reads and writes files in data/ (for example data/menu.csv and data/orders.csv). If a data file does not exist yet, the program starts cleanly and creates it when data is saved.
+
+Run the tests: ./run.sh test (or run.bat test) runs the test runner/checks to verify validation rules, file persistence, and ordering logic.
+
+The program provides a main window and supporting dialogs matching the wireframes in the SRS.
+
+## Screen 1: Main Window
+
+ss png HAHAAHHA
+
+| Button | What it does |
+| :--- | :--- |
+| **Add Item** | Opens the item dialog to add a new menu item |
+| **Edit Item** | Opens the item dialog to update the selected menu item |
+| **Delete Item** | Removes the selected menu item after confirmation |
+| **New Order** | Opens the order dialog to select items, quantities, and customer details |
+| **Complete / Cancel Order** | Updates the status of a selected order and computes the total |
+| **Order Summary / Totals** | Displays active orders, pending amounts, or daily sales totals |
+| **History** | Opens the log of recorded orders |
+
+Search results for laptop:
+
+ss png HAHHAHAHAHA
+
+## Screen 2: Equipment Dialog (Add and Edit)
+
+ss HAHHAAHAHHAAH
+ss HAHHAAHAHHAAH
+ss HAHHAAHAHHAAH
+
+## Screen 3: Order Dialog
+
+ss HAHHAAHAHHAAH
+ss HAHHAAHAHHAAH
+ss HAHHAAHAHHAAH
+ss HAHHAAHAHHAAH
+
+## Screen 4: Order History Dialog
+
+ss HAHHAAHAHHAAH
+ss HAHHAAHAHHAAH
+ss HAHHAAHAHHAAH
+
+## Data Files
+| File | Contents | Sample line (placeholder) |
+| :--- | :--- | :--- |
+| `data/menu.csv` | Menu items: ID, category/type, name, price, availability/extra fields | `M-001, Meal, Chicken Adobo w/ Rice, 65.00, Available` |
+| `data/orders.csv` | Recorded orders: order ID, date/time, customer, items, total, status | `ORD-001, 2026-12-07, Juan Dela Cruz, M-001 x1, 65.00, Completed` |
+| `data/menu_damaged_sample.csv` | Sample file with intentional errors used to test damaged-line handling | `M-002, Meal, Sinigang, not_a_price` |
+
+canteen-ordering-system/
+├── src/
+│   ├── Main.java                 # starts the program
+│   ├── model/                    # item/order domain classes, abstract base classes, interfaces, Validator
+│   ├── exceptions/               # custom exception classes
+│   ├── storage/                  # repository interfaces and in-memory / file-backed storage classes
+│   ├── service/                  # ordering, pricing, and reporting logic
+│   └── gui/                      # Swing windows and dialogs
+├── test/                         # console/unit test classes
+├── data/                         # CSV data files and damaged test sample
+├── docs/
+│   └── diagrams/                 # UML diagrams and navigation map
+├── screenshots/                  # screen captures used in README/SRS
+├── SRS.md, SRS.pdf               # Software Requirements Specification
+├── README.md                     # this file
+└── run.sh, run.bat               # build, run, and test scripts
+
+## Project Requirements Checklist
+| ID | Requirement | Where it is met |
+| :--- | :--- | :--- |
+| **T1** | At least 6 classes besides the GUI | `model`, `exceptions`, `storage`, and `service` packages |
+| **T2** | Encapsulation | Private fields, validating setters, `Validator` |
+| **T3** | Inheritance | Menu item and exception subclasses extending base classes |
+| **T4** | Polymorphism | Overridden pricing/display methods and polymorphic collections |
+| **T5** | Abstraction | Abstract base class(es) and interfaces (`Store`, orderable/pricing contracts) |
+| **T6, T7** | File persistence and robust loading | File storage classes with damaged-line skipping and reporting |
+| **T8** | Exceptions | Custom exception classes and `try-with-resources` file I/O |
+| **T9** | Input validation | `Validator` and inline/dialog error messages |
+| **T10** | GUI with at least 3 screens | Main window and dialogs supporting CRUD and ordering workflows |
+| **T11** | Documentation | `/** */` Javadoc comments on public/protected members, `README.md`, and `SRS` |
+| **T12** | Standalone | Uses standard JDK libraries only |
+
+## Known Limitations
+
+* There is no login. Anyone who can use the computer can use the program.
+* Only one person should use the program at a time. Two copies running at once could overwrite each other's changes.
+* The whole menu or order data file is rewritten after every change. If the computer loses power in the middle of a write, the file could be damaged. Keep a backup copy of the `data` folder.
+* Item names and customer names cannot contain commas, because commas separate the fields in the files.
+* The order history uses the computer's clock for dates and times.
+* Swing draws buttons and windows a little differently on Windows, macOS, and Linux, so your screen may not look exactly like the screenshots.
+
+## Contribution Log
+
+| Date | Member | What I did | Files or classes |
+| :--- | :--- | :--- | :--- |
+| Date 1 | Member 4 | Wrote the SRS draft: scope, requirements, use cases, and wireframes | `SRS.md` |
+| Date 2 | Member 1 | Wrote the model classes and validation rules | `model/*`, `Validator` |
+| Date 3 | Member 2 | Wrote custom exceptions, storage classes, and ordering service | `exceptions/*`, `storage/*`, `service/*` |
+| Date 4 | Member 3 | Built the main window and order/history dialogs | `gui/*` |
+| Date 5 | All | Code review, testing, screenshots, and final documentation updates | All packages, `SRS.md`, `README.md` |
+
+## Credits and Sources
+* Oracle. The Java Tutorials (Basic I/O, Exceptions, Swing).
+* CS 214 course materials and examples on OOP principles, file I/O, exception handling, and Swing GUIs.
+
+## Statement of Originality
+
+We confirm that this project is our own work, that all sources are credited above, and that all data in the program is fake.
+
+| Member | Signature (typed name) | Date |
+| :--- | :--- | :--- |
+| Trisha Lei N. Olay | Trisha Lei N. Olay | 2026-12-07 | papalitan pa date
+| Mary Grace B. Orcales | Mary Grace B. Orcales | 2026-12-07 | papalitan pa date
+| Ma. Camille O. Resare | Ma. Camille O. Resare | 2026-12-07 | papalitan pa date
+| Nicole Rhyz N. Pentecostes | Nicole Rhyz N. Pentecostes | 2026-12-07 | papalitan pa date
+
+
+
+
+
+
+
