@@ -144,11 +144,11 @@ canteen-ordering-system/
 
 | Date | Member | What I did | Files or classes |
 | :--- | :--- | :--- | :--- |
-| Date 1 | Member 4 | Wrote the SRS draft: scope, requirements, use cases, and wireframes | `SRS.md` |
-| Date 2 | Member 1 | Wrote the model classes and validation rules | `model/*`, `Validator` |
-| Date 3 | Member 2 | Wrote custom exceptions, storage classes, and ordering service | `exceptions/*`, `storage/*`, `service/*` |
-| Date 4 | Member 3 | Built the main window and order/history dialogs | `gui/*` |
-| Date 5 | All | Code review, testing, screenshots, and final documentation updates | All packages, `SRS.md`, `README.md` |
+| Date 1 | Nicole Rhyz N. Pentecostes | Wrote the SRS draft: scope, requirements, use cases, and wireframes | `SRS.md` |
+| Date 2 | Trisha Lei N. Olay | Wrote the model classes and validation rules | `model/*`, `Validator` |
+| Date 3 | Mary Grace B. Orcales | Wrote custom exceptions, storage classes, and ordering service | `exceptions/*`, `storage/*`, `service/*` |
+| Date 4 | Ma. Camille O. Resare | Built the main window and order/history dialogs | `gui/*` |
+| Date 5 | Everyone | Code review, testing, screenshots, and final documentation updates | All packages, `SRS.md`, `README.md` |
 
 ## Credits and Sources
 * Oracle. The Java Tutorials (Basic I/O, Exceptions, Swing).
