@@ -105,10 +105,10 @@ Search results for sinigang:
 ## Screen 2: Equipment Dialog (Add and Edit)
 
 Add:
-[ss3](screen3.png)
+![ss3](screen3.png)
 
 Edit:
-[ss4](screen4.png)
+![ss4](screen4.png)
 
 ## Screen 3: Order Dialog
 
