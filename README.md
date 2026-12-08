@@ -57,7 +57,7 @@ The program provides a main window and supporting dialogs matching the wireframe
 
 ## Screen 1: Main Window
 
-ss png HAHAAHHA
+![ss1](screen1.png)
 
 | Button | What it does |
 | :--- | :--- |
@@ -69,14 +69,14 @@ ss png HAHAAHHA
 | **Order Summary / Totals** | Displays active orders, pending amounts, or daily sales totals |
 | **History** | Opens the log of recorded orders |
 
-Search results for laptop:
+Search results for sinigang:
 
-![ss1](screen1.png)
+![ss2](screen2.png)
 
 ## Screen 2: Equipment Dialog (Add and Edit)
 
-[ss2](<"C:\Users\hanna\Downloads\Screenshot 2026-12-07 145704.png">)
-[ss3](<"C:\Users\hanna\Downloads\Screenshot 2026-12-07 145420.png">)
+[ss3](screen3.png)
+[ss4](screen4.png)
 
 ## Screen 3: Order Dialog
 
