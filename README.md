@@ -71,7 +71,7 @@ ss png HAHAAHHA
 
 Search results for laptop:
 
-[ss1](<"C:\Users\hanna\Downloads\Screenshot 2026-12-07 145826.png">)
+![ss1](screen1.png)
 
 ## Screen 2: Equipment Dialog (Add and Edit)
 
