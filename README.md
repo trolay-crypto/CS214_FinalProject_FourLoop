@@ -212,7 +212,6 @@ canteen-ordering-system/
 * Java documentation and course learning materials were used as references for Java programming concepts.
 * ChatGPT (OpenAI) was used as an AI assistance tool for guidance, code review, documentation preparation, and project-related explanations.
 * Mermaid Live Editor (mermaid.live) was used to create and render the UML diagrams.
-* [Add any other tutorials, websites, tools, or references used by the group.]
 
 ## Statement of Originality
 
