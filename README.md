@@ -40,20 +40,49 @@ The full requirements, use cases, class diagrams, screen designs, and data dicti
 | **Encapsulation** | Private fields with validating setters/getters across model and order classes, with validation rules centralized in `Validator`. |
 | **Inheritance** | Menu item subclasses extend a base menu/order item class (and custom exceptions extend a base application/order exception class). |
 | **Polymorphism** | Price/fee calculation and item description methods are overridden in subclasses and invoked polymorphically across collections. |
-| **Abstract class** | Base item/entity class defining shared state and abstract methods for item type, details/specs, and pricing. |
-| **Interface** | Repository/store and orderable/pricing interfaces decoupling the GUI from concrete storage and calculation implementations. |
+| **Abstract class** | MenuItem is an abstract class with an abstract computePrice() method. |
+| **Interface** | Discountable is implemented by Meal, Drink, and Order. MenuStore and OrderStore define storage operations. |
+| **Method Overloading** | Order provides overloaded addItem() methods. |
+| **Factory Pattern** | MenuItemFactory creates menu item objects based on their types. |
 | **File handling** | File loading and saving use `BufferedReader` and `BufferedWriter` with try-with-resources to persist menu items and order records. |
 | **Custom exceptions** | Domain-specific exceptions (such as invalid input, duplicate ID, out-of-stock/unavailable item, or invalid order state) caught by the UI to show clear dialogs. |
+| **Exception Handling** | Try-catch statements and try-with-resources are used when handling file operations and invalid data. |
 
 ## How to Run
 
-**Requirements:** JDK 11 or later (JDK 21 recommended). Any IDE works, for example NetBeans.
+**Requirements:** Java Development Kit (JDK) 21, Visual Studio Code or another Java-compatible IDE, Java source files included in the project
 
-Data files: The program reads and writes files in data/ (for example data/menu.csv and data/orders.csv). If a data file does not exist yet, the program starts cleanly and creates it when data is saved.
+**Option 1: Using Visual Studio Code**
 
-Run the tests: ./run.sh test (or run.bat test) runs the test runner/checks to verify validation rules, file persistence, and ordering logic.
+1. Install JDK 21 on your computer.
 
-The program provides a main window and supporting dialogs matching the wireframes in the SRS.
+2. Open Visual Studio Code.
+
+3. Select File → Open Folder.
+
+4. Choose the extracted CS214_FinalProject_GroupieV2.java project folder.
+
+5. Make sure the Java files and folders are visible inside src.
+
+6. Open src/Main.java.
+
+7. Click Run above the main() method.
+
+Make sure the program runs with the project folder as its working directory so it can locate the data folder.
+
+**Option 2: Using the Terminal**
+
+1. Open a terminal in the main project folder, CS214_FinalProject_GroupieV2.java.
+
+2. Compile all Java source files:
+
+javac -d out $(find src -name "*.java")
+
+3. Run the application:
+
+java -cp out Main
+
+*Important:* Run the commands from the main project folder, not from inside src, because the application uses relative paths to locate its data files.
 
 ## Screen 1: Main Window
 
