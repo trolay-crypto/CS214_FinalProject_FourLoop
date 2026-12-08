@@ -98,11 +98,21 @@ java -cp out Main
 | **Order Summary / Totals** | Displays active orders, pending amounts, or daily sales totals |
 | **History** | Opens the log of recorded orders |
 
+Example for searching an item.
+
 Search results for sinigang:
 
 ![ss2](screen2.png)
 
 ## Screen 2: Equipment Dialog (Add and Edit)
+The Menu screen allows users to manage the canteen's available food and drink items.
+Users can:
+View the existing menu.
+Add new menu items.
+Search for menu items.
+Edit existing menu item information.
+Change item availability.
+Delete menu items.
 
 Add:
 ![ss3](screen3.png)
@@ -110,12 +120,30 @@ Add:
 Edit:
 ![ss4](screen4.png)
 
-## Screen 3: Order Dialog
+## Screen 3: New Order
+The New Order screen allows users to create customer orders.
+Users can:
+Enter the customer's name.
+Select an available menu item.
+Set the quantity.
+Add items to the order.
+View the items in the cart.
+Apply the 10% student discount.
+View the calculated total.
+Place the order.
 
+![ss5](screen5.png)
 
+## Screen 4: Order History
+The Order History screen allows users to manage previously created orders.
+Users can:
+View saved orders.
+Search for a specific order.
+View order details.
+Change an order's status to Served or Cancelled.
+Delete an order.
 
-## Screen 4: Order History Dialog
-
+![ss6](screen6.png)
 
 
 ## How to Use
