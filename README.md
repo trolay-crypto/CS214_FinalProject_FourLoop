@@ -75,13 +75,15 @@ Make sure the program runs with the project folder as its working directory so i
 1. Open a terminal in the main project folder, CS214_FinalProject_GroupieV2.java.
 
 2. Compile all Java source files:
+```bash
 
 javac -d out $(find src -name "*.java")
+ ```
 
 3. Run the application:
-
+```bash
 java -cp out Main
-
+```
 *Important:* Run the commands from the main project folder, not from inside src, because the application uses relative paths to locate its data files.
 
 ## Screen 1: Main Window
