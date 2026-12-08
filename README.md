@@ -71,26 +71,20 @@ ss png HAHAAHHA
 
 Search results for laptop:
 
-[ss1](<Screenshot 2026-12-07 145420.png>)
+[ss1](<"C:\Users\hanna\Downloads\Screenshot 2026-12-07 145826.png">)
 
 ## Screen 2: Equipment Dialog (Add and Edit)
 
-ss HAHHAAHAHHAAH
-ss HAHHAAHAHHAAH
-ss HAHHAAHAHHAAH
+[ss2](<"C:\Users\hanna\Downloads\Screenshot 2026-12-07 145704.png">)
+[ss3](<"C:\Users\hanna\Downloads\Screenshot 2026-12-07 145420.png">)
 
 ## Screen 3: Order Dialog
 
-ss HAHHAAHAHHAAH
-ss HAHHAAHAHHAAH
-ss HAHHAAHAHHAAH
-ss HAHHAAHAHHAAH
+
 
 ## Screen 4: Order History Dialog
 
-ss HAHHAAHAHHAAH
-ss HAHHAAHAHHAAH
-ss HAHHAAHAHHAAH
+
 
 ## Data Files
 | File | Contents | Sample line (placeholder) |
