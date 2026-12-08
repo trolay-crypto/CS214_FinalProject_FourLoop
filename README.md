@@ -86,6 +86,8 @@ java -cp out Main
 ```
 *Important:* Run the commands from the main project folder, not from inside src, because the application uses relative paths to locate its data files.
 
+## How to Use
+
 ## Screen 1: Main Window
 
 ![ss1](screen1.png)
@@ -109,12 +111,12 @@ Search results for sinigang:
 ## Screen 2: Equipment Dialog (Add and Edit)
 The Menu screen allows users to manage the canteen's available food and drink items.
 Users can:
-View the existing menu.
-Add new menu items.
-Search for menu items.
-Edit existing menu item information.
-Change item availability.
-Delete menu items.
+*View the existing menu.
+*Add new menu items.
+*Search for menu items.
+*Edit existing menu item information.
+*Change item availability.
+*Delete menu items.
 
 Add:
 ![ss3](screen3.png)
@@ -125,44 +127,28 @@ Edit:
 ## Screen 3: New Order
 The New Order screen allows users to create customer orders.
 Users can:
-Enter the customer's name.
-Select an available menu item.
-Set the quantity.
-Add items to the order.
-View the items in the cart.
-Apply the 10% student discount.
-View the calculated total.
-Place the order.
+*Enter the customer's name.
+*Select an available menu item.
+*Set the quantity.
+*Add items to the order.
+*View the items in the cart.
+*Apply the 10% student discount.
+*View the calculated total.
+*Place the order.
 
 ![ss5](screen5.png)
 
 ## Screen 4: Order History
 The Order History screen allows users to manage previously created orders.
 Users can:
-View saved orders.
-Search for a specific order.
-View order details.
-Change an order's status to Served or Cancelled.
-Delete an order.
+*View saved orders.
+*Search for a specific order.
+*View order details.
+*Change an order's status to Served or Cancelled.
+*Delete an order.
 
 ![ss6](screen6.png)
 
-
-## How to Use
-
-[For each screen, write what it is for and how to use it. Add a screenshot.]
-
-### Screen 1: [Inventory]
-
-![Inventory screen](screenshots/inventory.png)
-
-[What the user can do here.]
-
-### Screen 2: [Add Equipment]
-
-![Add equipment screen](screenshots/add_equipment.png)
-
-[What the user can do here.]
 
 ## Data Files
 | File | Contents | Sample line (placeholder) |
