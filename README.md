@@ -71,7 +71,7 @@ ss png HAHAAHHA
 
 Search results for laptop:
 
-![ss1](<Screenshot 2026-12-07 145420.png>)
+[ss1](<Screenshot 2026-12-07 145420.png>)
 
 ## Screen 2: Equipment Dialog (Add and Edit)
 
