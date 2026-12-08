@@ -205,8 +205,8 @@ canteen-ordering-system/
 | Date 1 | Nicole Rhyz N. Pentecostes | Wrote the SRS draft: scope, requirements, use cases, and wireframes | `SRS.md` |
 | Date 2 | Trisha Lei N. Olay | Wrote the model classes and validation rules | `model/*`, `Validator` |
 | Date 3 | Mary Grace B. Orcales | Wrote custom exceptions, storage classes, and ordering service | `exceptions/*`, `storage/*`, `service/*` |
-| Date 4 | Ma. Camille O. Resare | Built the main window and order/history dialogs | `gui/*` |
-| Date 5 | Everyone | Code review, testing, screenshots, and final documentation updates | All packages, `SRS.md`, `README.md` |
+| Date 4 | Ma. Camille O. Resare | Built the main window and order/history dialogs, designed the UML class diagram | `gui/*`, `UML/*` |
+| Date 5 | Everyone | Code review, testing, screenshots, and final documentation updates | All packages, `SRS.pdf`, `README.md` |
 
 ## Credits and Sources
 * Java documentation and course learning materials were used as references for Java programming concepts.
