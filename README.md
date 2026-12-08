@@ -75,13 +75,15 @@ Make sure the program runs with the project folder as its working directory so i
 1. Open a terminal in the main project folder, CS214_FinalProject_GroupieV2.java.
 
 2. Compile all Java source files:
+```bash
 
 javac -d out $(find src -name "*.java")
+ ```
 
 3. Run the application:
-
+```bash
 java -cp out Main
-
+```
 *Important:* Run the commands from the main project folder, not from inside src, because the application uses relative paths to locate its data files.
 
 ## Screen 1: Main Window
@@ -221,8 +223,9 @@ canteen-ordering-system/
 | Date 5 | Everyone | Code review, testing, screenshots, and final documentation updates | All packages, `SRS.md`, `README.md` |
 
 ## Credits and Sources
-* Oracle. The Java Tutorials (Basic I/O, Exceptions, Swing).
-* CS 214 course materials and examples on OOP principles, file I/O, exception handling, and Swing GUIs.
+* Java documentation and course learning materials were used as references for Java programming concepts.
+* ChatGPT (OpenAI) was used as an AI assistance tool for guidance, code review, documentation preparation, and project-related explanations.
+* [Add any other tutorials, websites, tools, or references used by the group.]
 
 ## Statement of Originality
 
@@ -230,7 +233,7 @@ We confirm that this project is our own work, that all sources are credited abov
 
 | Member | Signature (typed name) | Date |
 | :--- | :--- | :--- |
-| Trisha Lei N. Olay | Trisha Lei N. Olay | 2026-12-07 | papalitan pa date
-| Mary Grace B. Orcales | Mary Grace B. Orcales | 2026-12-07 | papalitan pa date
-| Ma. Camille O. Resare | Ma. Camille O. Resare | 2026-12-07 | papalitan pa date
-| Nicole Rhyz N. Pentecostes | Nicole Rhyz N. Pentecostes | 2026-12-07 | papalitan pa date
+| Trisha Lei N. Olay | Trisha Lei N. Olay | 2026-12-08 | 
+| Mary Grace B. Orcales | Mary Grace B. Orcales | 2026-12-08 | 
+| Ma. Camille O. Resare | Ma. Camille O. Resare | 2026-12-08 | 
+| Nicole Rhyz N. Pentecostes | Nicole Rhyz N. Pentecostes | 2026-12-08 |
