@@ -2,6 +2,7 @@ package gui;
 
 
 import java.awt.BorderLayout;
+import java.awt.Color;
 import java.awt.FlowLayout;
 import java.io.IOException;
 import javax.swing.JButton;
@@ -71,7 +72,36 @@ public class HistoryPanel extends JPanel {
         servedButton.addActionListener(e -> changeStatus(Order.Status.SERVED));
         cancelButton.addActionListener(e -> changeStatus(Order.Status.CANCELLED));
         deleteButton.addActionListener(e -> deleteOrder());
+
+
+        applyHistoryButtonColors(servedButton, cancelButton, deleteButton, searchButton, clearButton);
         refresh();
+    }
+
+
+    private void applyHistoryButtonColors(
+            JButton markServedButton,
+            JButton cancelOrderButton,
+            JButton deleteOrderButton,
+            JButton searchButton,
+            JButton showAllButton
+    ) {
+        styleButton(markServedButton, new Color(13, 148, 136), Color.WHITE);  // Teal - Mark Served
+        styleButton(cancelOrderButton, new Color(217, 119, 6), Color.WHITE);  // Amber - Cancel Order
+        styleButton(deleteOrderButton, new Color(220, 38, 38), Color.WHITE);  // Red - Delete Order
+        styleButton(searchButton, new Color(79, 70, 229), Color.WHITE);      // Indigo - Search
+        styleButton(showAllButton, new Color(100, 116, 139), Color.WHITE);   // Slate - Show All
+    }
+
+
+    private void styleButton(JButton button, Color background, Color foreground) {
+        if (button == null) {
+            return;
+        }
+        button.setBackground(background);
+        button.setForeground(foreground);
+        button.setFocusPainted(false);
+        button.setOpaque(true);
     }
 
 
