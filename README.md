@@ -86,6 +86,8 @@ java -cp out Main
 ```
 *Important:* Run the commands from the main project folder, not from inside src, because the application uses relative paths to locate its data files.
 
+## How to Use
+
 ## Screen 1: Main Window
 
 ![ss1](screen1.png)
@@ -109,12 +111,12 @@ Search results for sinigang:
 ## Screen 2: Equipment Dialog (Add and Edit)
 The Menu screen allows users to manage the canteen's available food and drink items.
 Users can:
-View the existing menu.
-Add new menu items.
-Search for menu items.
-Edit existing menu item information.
-Change item availability.
-Delete menu items.
+* View the existing menu.
+* Add new menu items.
+* Search for menu items.
+* Edit existing menu item information.
+* Change item availability.
+* Delete menu items.
 
 Add:
 ![ss3](screen3.png)
@@ -125,44 +127,28 @@ Edit:
 ## Screen 3: New Order
 The New Order screen allows users to create customer orders.
 Users can:
-Enter the customer's name.
-Select an available menu item.
-Set the quantity.
-Add items to the order.
-View the items in the cart.
-Apply the 10% student discount.
-View the calculated total.
-Place the order.
+* Enter the customer's name.
+* Select an available menu item.
+* Set the quantity.
+* Add items to the order.
+* View the items in the cart.
+* Apply the 10% student discount.
+* View the calculated total.
+* Place the order.
 
 ![ss5](screen5.png)
 
 ## Screen 4: Order History
 The Order History screen allows users to manage previously created orders.
 Users can:
-View saved orders.
-Search for a specific order.
-View order details.
-Change an order's status to Served or Cancelled.
-Delete an order.
+* View saved orders.
+* Search for a specific order.
+* View order details.
+* Change an order's status to Served or Cancelled.
+* Delete an order.
 
 ![ss6](screen6.png)
 
-
-## How to Use
-
-[For each screen, write what it is for and how to use it. Add a screenshot.]
-
-### Screen 1: [Inventory]
-
-![Inventory screen](screenshots/inventory.png)
-
-[What the user can do here.]
-
-### Screen 2: [Add Equipment]
-
-![Add equipment screen](screenshots/add_equipment.png)
-
-[What the user can do here.]
 
 ## Data Files
 | File | Contents | Sample line (placeholder) |
@@ -219,13 +205,13 @@ canteen-ordering-system/
 | Date 1 | Nicole Rhyz N. Pentecostes | Wrote the SRS draft: scope, requirements, use cases, and wireframes | `SRS.md` |
 | Date 2 | Trisha Lei N. Olay | Wrote the model classes and validation rules | `model/*`, `Validator` |
 | Date 3 | Mary Grace B. Orcales | Wrote custom exceptions, storage classes, and ordering service | `exceptions/*`, `storage/*`, `service/*` |
-| Date 4 | Ma. Camille O. Resare | Built the main window and order/history dialogs | `gui/*` |
-| Date 5 | Everyone | Code review, testing, screenshots, and final documentation updates | All packages, `SRS.md`, `README.md` |
+| Date 4 | Ma. Camille O. Resare | Built the main window and order/history dialogs, designed the UML class diagram | `gui/*`, `UML/*` |
+| Date 5 | Everyone | Code review, testing, screenshots, and final documentation updates | All packages, `SRS.pdf`, `README.md` |
 
 ## Credits and Sources
 * Java documentation and course learning materials were used as references for Java programming concepts.
 * ChatGPT (OpenAI) was used as an AI assistance tool for guidance, code review, documentation preparation, and project-related explanations.
-* [Add any other tutorials, websites, tools, or references used by the group.]
+* Mermaid Live Editor (mermaid.live) was used to create and render the UML diagrams.
 
 ## Statement of Originality
 
