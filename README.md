@@ -1,6 +1,6 @@
 # Canteen Ordering System
 
-Demo and walkthrough video: [Watch on YouTube](https://www.youtube.com/)
+Demo and walkthrough video: [Watch on YouTube](https://youtu.be/QunXq7CCk7k?si=RrqJux2zuYSSvLh_)
 
 ## Team Information
 
