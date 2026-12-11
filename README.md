@@ -90,7 +90,7 @@ java -cp out Main
 
 ## Screen 1: Main Window
 
-![ss1](screen1.png)
+![ss1](screenshots/screen1.png)
 
 | Button | What it does |
 | :--- | :--- |
@@ -106,7 +106,7 @@ Example for searching an item.
 
 Search results for sinigang:
 
-![ss2](screen2.png)
+![ss2](screenshots/screen2.png)
 
 ## Screen 2: Equipment Dialog (Add and Edit)
 The Menu screen allows users to manage the canteen's available food and drink items.
@@ -119,10 +119,10 @@ Users can:
 * Delete menu items.
 
 Add:
-![ss3](screen3.png)
+![ss3](screenshots/screen3.png)
 
 Edit:
-![ss4](screen4.png)
+![ss4](screenshots/screen4.png)
 
 ## Screen 3: New Order
 The New Order screen allows users to create customer orders.
@@ -136,7 +136,7 @@ Users can:
 * View the calculated total.
 * Place the order.
 
-![ss5](screen5.png)
+![ss5](screenshots/screen5.png)
 
 ## Screen 4: Order History
 The Order History screen allows users to manage previously created orders.
@@ -147,7 +147,7 @@ Users can:
 * Change an order's status to Served or Cancelled.
 * Delete an order.
 
-![ss6](screen6.png)
+![ss6](screenshots/screen6.png)
 
 
 ## Data Files
