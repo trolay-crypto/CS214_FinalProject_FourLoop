@@ -157,22 +157,36 @@ Users can:
 | `data/orders.csv` | One recorded order per line: order ID, date/time, customer, items, total, status | `ORD-001,2026-12-07,Juan Dela Cruz,M-001 x1,65.00,Completed` |
 | `data/menu_damaged_sample.csv` | A file with deliberate mistakes, used to test the damaged-line handling | `M-002,Meal,Sinigang,not_a_price` |
 
-canteen-ordering-system/
+## Project Structure
+
+```text
+Canteen Ordering System/
+│
 ├── src/
-│   ├── Main.java                 # starts the program
-│   ├── model/                    # item/order domain classes, abstract base classes, interfaces, Validator
-│   ├── exceptions/               # custom exception classes
-│   ├── storage/                  # repository interfaces and in-memory / file-backed storage classes
-│   ├── service/                  # ordering, pricing, and reporting logic
-│   └── gui/                      # Swing windows and dialogs
-├── test/                         # console/unit test classes
-├── data/                         # CSV data files and damaged test sample
-├── docs/
-│   └── diagrams/                 # UML diagrams and navigation map
-├── screenshots/                  # screen captures used in README/SRS
-├── SRS.md, SRS.pdf               # Software Requirements Specification
-├── README.md                     # this file
-└── run.sh, run.bat               # build, run, and test scripts
+│   ├── model/
+│   ├── exceptions/
+│   ├── storage/
+│   ├── gui/
+│   ├── ConsoleTest.java
+│   └── Main.java
+│
+├── data/
+│   ├── menu.csv
+│   ├── orders.csv
+│   └── menu_damaged.csv
+│
+├── screenshots/
+│   ├── screen1.png
+│   ├── screen2.png
+│   ├── screen3.png
+│   ├── screen4.png
+│   ├── screen5.png
+│   └── screen6.png
+│
+├── SRS.pdf
+├── README.md
+└── .gitignore
+```
 
 ## Project Requirements Checklist
 | ID | Requirement | Where it is met |
