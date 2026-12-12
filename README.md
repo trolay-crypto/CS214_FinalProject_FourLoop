@@ -2,6 +2,8 @@
 
 Demo and walkthrough video: [Watch on YouTube](https://youtu.be/QunXq7CCk7k?si=RrqJux2zuYSSvLh_)
 
+Source Code: [Canteen Ordering System – GitHub Repository](https://github.com/trolay-crypto/CS214_FinalProject_FourLoop)
+
 ## Team Information
 
 | Member name | Role | Main parts written |
